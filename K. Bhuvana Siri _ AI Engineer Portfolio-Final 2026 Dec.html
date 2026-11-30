@@ -1,0 +1,1442 @@
+<!DOCTYPE html>
+<html data-skin="pop" lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
+  <title>
+   K. Bhuvana Siri | AI Engineer Portfolio
+  </title>
+  <link href="https://fonts.googleapis.com" rel="preconnect"/>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;family=Bricolage+Grotesque:wght@400;600;700;800&amp;family=DM+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/>
+  <style id="s-pop">
+   :root{--bg:#efe7ff;--tx:#16112e;--pn:#fff;--mut:#4d4670;--bd:#16112e;--ink:#16112e;--pk:#f0357a;--yl:#ffd23f;--mt:#35d49a;--bl:#3d55e6;--hl:#ffd23f;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#17122e;--tx:#f4efff;--pn:#231c45;--mut:#bdb4e6;--bd:#7b6fd0;--bl:#a3b0ff;--hl:#5b3fd6;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#17122e;--tx:#f4efff;--pn:#231c45;--mut:#bdb4e6;--bd:#7b6fd0;--bl:#a3b0ff;--hl:#5b3fd6;color-scheme:dark}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:calc(70px + env(safe-area-inset-top,0px))}
+body{margin:0;background:var(--bg);color:var(--tx);font:400 17px/1.6 "Bricolage Grotesque",system-ui,sans-serif;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(var(--bd) 1px,transparent 1.6px) 0 0/24px 24px;opacity:.16}
+a{color:var(--bl);font-weight:600}
+:focus-visible{outline:3px solid var(--bl);outline-offset:3px}
+.mono,.tag,.chip,.metrics span,.tl .d,.st,pre,.db h4{font-family:"DM Mono",ui-monospace,monospace}
+.wrap{max-width:1060px;margin:0 auto;padding:0 20px}
+nav{position:sticky;top:0;z-index:20;background:var(--yl);color:var(--ink);border-bottom:3px solid var(--ink);padding-top:env(safe-area-inset-top,0px)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:58px}
+nav a{color:var(--ink)}.logo{font-weight:800;font-size:22px;text-decoration:none}.logo b{color:var(--pk)}
+nav ul{display:flex;gap:18px;list-style:none;margin:0;padding:0;overflow-x:auto;scrollbar-width:none}
+nav li a{font-size:15px;font-weight:700;white-space:nowrap}nav li a:hover{text-decoration:underline wavy}
+section{padding:76px 0 8px}
+h2{display:inline-block;font-size:clamp(30px,5vw,46px);font-weight:800;line-height:1.1;letter-spacing:-.02em;margin:0 0 8px;background:linear-gradient(transparent 62%,var(--hl) 62% 92%,transparent 92%)}
+h2 .p{display:none}
+.sub{color:var(--mut);margin:0 0 30px;max-width:60ch}
+.hero{padding:60px 0 28px;display:grid;gap:34px;grid-template-columns:1.35fr .65fr;align-items:center}
+.hi{display:inline-block;background:var(--mt);color:var(--ink);border:3px solid var(--bd);border-radius:999px;padding:3px 14px;font-weight:700;margin-bottom:16px;transform:rotate(-2deg)}
+h1{font-size:clamp(42px,8.4vw,86px);line-height:.98;margin:0 0 20px;font-weight:800;letter-spacing:-.035em}
+h1 span{background:var(--pk);color:#fff;padding:0 .14em;border-radius:8px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.lead{font-size:19px;max-width:54ch;margin:0 0 26px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:11px 20px;border:3px solid var(--bd);border-radius:10px;background:var(--pn);color:var(--tx);font:700 16px "Bricolage Grotesque",sans-serif;cursor:pointer;box-shadow:4px 4px 0 var(--bd);text-decoration:none;transition:transform .12s,box-shadow .12s}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--bd);text-decoration:none}.btn:active{transform:translate(3px,3px);box-shadow:1px 1px 0 var(--bd)}
+.btn.fill{background:var(--pk);color:#fff}
+.me{background:var(--yl);color:var(--ink);border:3px solid var(--bd);border-radius:18px;box-shadow:8px 8px 0 var(--bd);padding:22px;display:grid;gap:6px;justify-items:start;transform:rotate(2.5deg)}
+.me b{font-size:22px;font-weight:800}.me span{font-size:15px}
+.av{width:84px;height:84px;border-radius:50%;background:var(--pk);color:#fff;border:3px solid var(--ink);display:grid;place-items:center;font-size:34px;font-weight:800;margin-bottom:6px}
+.me .ok{background:var(--mt);border:2px solid var(--ink);border-radius:999px;padding:1px 12px;font-weight:700;margin-top:6px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin:44px 0 0}
+.stat{background:var(--pn);border:3px solid var(--bd);border-radius:14px;box-shadow:5px 5px 0 var(--bd);padding:14px 16px}
+.stat:nth-child(odd){transform:rotate(-1.6deg)}.stat:nth-child(even){transform:rotate(1.2deg)}
+.stat b{display:block;font-size:38px;font-weight:800;color:var(--pk);line-height:1.05}.stat span{color:var(--mut);font-size:14px}
+.marq{margin:56px 0 0;width:100vw;margin-left:calc(50% - 50vw);overflow:hidden;background:var(--bl);color:#fff;border-block:3px solid var(--ink);transform:rotate(-1deg)}
+.marq div{display:flex;width:max-content;animation:mq 30s linear infinite}
+.marq span{padding:12px 24px;font-size:22px;font-weight:800;white-space:nowrap}.marq span::after{content:"\2726";margin-left:48px;color:var(--yl)}
+@keyframes mq{to{transform:translateX(-50%)}}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:22px}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.wy{border:3px solid var(--ink);border-radius:16px;padding:20px;color:var(--ink);box-shadow:6px 6px 0 var(--bd)}
+.wy b{font-size:21px;font-weight:800;line-height:1.2;display:block;margin-bottom:8px}.wy p{margin:0}
+.wy.y{background:var(--yl)}.wy.p{background:#ff9ec0}.wy.m{background:var(--mt)}
+.box,.card{background:var(--pn);border:3px solid var(--bd);border-radius:14px;box-shadow:6px 6px 0 var(--bd);padding:22px}
+.box h3,.card h3{margin:0 0 6px;font-size:21px;font-weight:800;line-height:1.2}.box p{margin:0;color:var(--mut)}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:22px}
+.chips{display:flex;flex-wrap:wrap;gap:7px}
+.chip{font-size:12px;color:#16112e;background:var(--yl);border:2px solid var(--ink);padding:2px 11px;border-radius:999px}
+.chip:nth-child(3n+2){background:var(--mt)}.chip:nth-child(3n){background:#ff9ec0}
+.proj{display:grid;gap:26px}
+.card{border-top:14px solid var(--ac,var(--yl))}
+.proj .card:nth-child(4n+2){--ac:var(--pk)}.proj .card:nth-child(4n+3){--ac:var(--mt)}.proj .card:nth-child(4n+4){--ac:var(--bl)}
+.tag{display:block;color:var(--mut);font-size:12px;margin:0 0 12px}
+.card ul{margin:0 0 14px;padding-left:20px;color:var(--mut)}.card li{margin:4px 0}.card li b{color:var(--tx)}
+.metrics{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.metrics span{font-size:12px;background:var(--mt);color:#16112e;border:2px solid var(--ink);padding:2px 10px;border-radius:8px}
+.links{display:flex;gap:18px;flex-wrap:wrap;margin-top:14px;font-size:15px}
+details{margin-top:12px;border-top:2px dashed var(--bd);padding-top:10px}
+summary{cursor:pointer;color:var(--pk);font-weight:700;list-style:none}summary::-webkit-details-marker{display:none}
+summary::before{content:"+ "}details[open] summary::before{content:"\2212 "}
+pre{margin:10px 0 0;padding:12px;background:var(--bg);border:2px solid var(--bd);border-radius:8px;overflow-x:auto;font-size:12px;line-height:1.55;color:var(--mut)}
+.tl{border-left:3px solid var(--bd);margin-left:8px;padding-left:26px;display:grid;gap:26px}
+.tl>div{position:relative}.tl>div::before{content:"";position:absolute;left:-36px;top:6px;width:16px;height:16px;border-radius:50%;background:var(--pk);border:3px solid var(--bd)}
+.tl h3{margin:6px 0 0;font-size:20px;font-weight:800}.tl p{margin:4px 0 0;color:var(--mut)}
+.tl .d{display:inline-block;background:var(--yl);color:#16112e;border:2px solid var(--ink);border-radius:999px;padding:0 12px;font-size:12px}
+.cert{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}
+.cert h3{font-size:18px}.st{font-size:12px;background:var(--mt);color:#16112e;border:2px solid var(--ink);border-radius:999px;padding:2px 12px}.st.wip{background:#ff9ec0}
+.contact{margin-bottom:64px}.mail{font-size:clamp(20px,4.2vw,38px);font-weight:800;word-break:break-all}
+footer{border-top:3px solid var(--bd);padding:22px 0 30px;color:var(--mut);font-size:14px}
+#toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:9px 18px;border-radius:10px;opacity:0;transition:.2s;pointer-events:none;font-weight:700}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+dialog{background:var(--pn);color:var(--tx);border:3px solid var(--bd);border-radius:16px;padding:0;width:min(780px,calc(100% - 24px));max-height:calc(100dvh - 32px);box-shadow:10px 10px 0 var(--bd)}
+dialog::backdrop{background:rgba(22,17,46,.65)}
+.dh{position:sticky;top:0;display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:16px 20px;background:var(--yl);color:var(--ink);border-bottom:3px solid var(--ink);z-index:1}
+.dh h3{margin:0;font-size:24px;font-weight:800}.dh .tag{margin:2px 0 0;color:#3d3560}
+.dh button{background:var(--pn);color:#16112e;border:3px solid var(--ink);border-radius:8px;padding:3px 12px;font:700 14px "Bricolage Grotesque",sans-serif;cursor:pointer;box-shadow:3px 3px 0 var(--ink)}
+.db{padding:2px 22px 26px}.db h4{color:var(--bl);font:500 14px "DM Mono",monospace;margin:22px 0 6px}
+.db p,.db li{color:var(--mut);margin:0 0 6px}.db ul{padding-left:20px;margin:0}.db .links{margin-top:20px}
+.clk{cursor:pointer;transition:transform .12s,box-shadow .12s}.clk:hover{transform:translate(-3px,-3px);box-shadow:9px 9px 0 var(--bd)}
+.more{margin-top:14px;font-size:15px;padding:8px 16px}
+@media (max-width:820px){.hero{grid-template-columns:1fr}.me{max-width:320px}.stats{grid-template-columns:repeat(2,1fr)}.grid2,.grid3{grid-template-columns:1fr}nav ul{gap:14px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.marq div{animation:none}.clk,.btn{transition:none}}
+  </style>
+  <style id="s-cyber" media="not all">
+   :root{--bg:#070b12;--panel:#0c1422;--line:#1a2b40;--tx:#d3e8f5;--mut:#7c93a8;--cy:#19e3ff;--mg:#ff3fd8;--ok:#4dffa8;--glow:rgba(25,227,255,.18);
+color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#eef5fa;--panel:#fff;--line:#c5d6e4;--tx:#0d2233;--mut:#496277;--cy:#006f8a;--mg:#b0128f;--ok:#087a4a;--glow:rgba(0,111,138,.12);color-scheme:light}#rain{display:none}}
+:root[data-theme="dark"]{color-scheme:dark}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:calc(64px + env(safe-area-inset-top,0px))}
+body{margin:0;background:var(--bg);color:var(--tx);font:400 16px/1.65 "Chakra Petch",system-ui,sans-serif;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(var(--line) 1px,transparent 1px) 0 0/48px 48px,linear-gradient(90deg,var(--line) 1px,transparent 1px) 0 0/48px 48px;opacity:.35;mask-image:radial-gradient(ellipse at 50% 0,#000 20%,transparent 75%);-webkit-mask-image:radial-gradient(ellipse at 50% 0,#000 20%,transparent 75%)}
+#rain{position:fixed;inset:0;z-index:-1;width:100%;height:100%;opacity:.16;pointer-events:none}
+a{color:var(--cy);text-decoration:none}a:hover{text-decoration:underline}
+:focus-visible{outline:2px solid var(--mg);outline-offset:3px}
+.mono,code,.chip,.tag{font-family:"JetBrains Mono",ui-monospace,monospace}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 86%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:56px}
+.logo{font-weight:700;color:var(--cy);letter-spacing:.02em}.logo b{color:var(--mg)}
+nav ul{display:flex;gap:18px;list-style:none;margin:0;padding:0;overflow-x:auto;scrollbar-width:none}
+nav li a{color:var(--mut);font-size:14px;white-space:nowrap}nav li a:hover{color:var(--cy);text-decoration:none}
+section{padding:72px 0 8px}
+h2{font-size:clamp(24px,4vw,32px);margin:0 0 6px;font-weight:600}
+h2 .p{color:var(--cy);font-family:"JetBrains Mono",monospace;font-weight:400}
+.sub{color:var(--mut);margin:0 0 28px;max-width:60ch}
+/* hero */
+.hero{padding:56px 0 24px;display:grid;gap:28px;grid-template-columns:1.15fr .85fr;align-items:center}
+h1{font-size:clamp(36px,7vw,64px);line-height:1.05;margin:0 0 14px;font-weight:700;letter-spacing:-.01em}
+h1 span{display:block;color:var(--cy);text-shadow:0 0 24px var(--glow)}
+.lead{color:var(--mut);max-width:52ch;margin:0 0 24px}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-block;padding:10px 18px;border:1px solid var(--cy);color:var(--cy);border-radius:4px;font-weight:500;background:transparent;cursor:pointer;font:inherit;font-weight:500;transition:background .15s,box-shadow .15s}
+.btn:hover{background:var(--glow);box-shadow:0 0 18px var(--glow);text-decoration:none}
+.btn.fill{background:var(--cy);color:var(--bg)}.btn.fill:hover{background:var(--cy);filter:brightness(1.1)}
+.term{background:var(--panel);border:1px solid var(--line);border-radius:8px;box-shadow:0 0 0 1px var(--glow),0 20px 60px -20px var(--glow);overflow:hidden}
+.term header{display:flex;gap:6px;align-items:center;padding:10px 14px;border-bottom:1px solid var(--line);font-size:12px;color:var(--mut)}
+.term header i{width:10px;height:10px;border-radius:50%;background:var(--line)}.term header i:first-child{background:var(--mg)}.term header i:nth-child(2){background:var(--cy)}.term header i:nth-child(3){background:var(--ok)}
+.term header span{margin-left:8px}
+#tty{margin:0;padding:16px;min-height:270px;font-size:13px;line-height:1.7;white-space:pre-wrap;word-break:break-word}
+.pr{color:var(--ok)}.k{color:var(--mg)}.v{color:var(--tx)}.cur{display:inline-block;width:8px;height:15px;background:var(--cy);vertical-align:-2px;animation:bl 1s steps(1) infinite}
+@keyframes bl{50%{opacity:0}}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:40px}
+.stat{border:1px solid var(--line);background:var(--panel);padding:14px 16px;border-radius:6px;border-left:3px solid var(--cy)}
+.stat b{display:block;font-size:26px;color:var(--cy);line-height:1.1}.stat span{color:var(--mut);font-size:13px}
+/* about */
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:20px}
+.box h3{margin:0 0 8px;font-size:17px;font-weight:600}
+.box p{margin:0;color:var(--mut)}
+/* skills */
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.skills h3{font-size:15px;color:var(--mg);margin:0 0 10px;font-family:"JetBrains Mono",monospace;font-weight:500}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font-size:12px;border:1px solid var(--line);padding:3px 9px;border-radius:3px;color:var(--tx);background:color-mix(in srgb,var(--cy) 5%,transparent)}
+/* projects */
+.proj{display:grid;gap:18px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:22px;position:relative}
+.card::before{content:"";position:absolute;left:-1px;top:18px;bottom:18px;width:3px;background:var(--cy);box-shadow:0 0 12px var(--cy)}
+.card.m::before{background:var(--mg);box-shadow:0 0 12px var(--mg)}
+.card h3{margin:0;font-size:21px;font-weight:600}
+.tag{color:var(--mut);font-size:12px;margin:2px 0 12px;display:block}
+.card ul{margin:0 0 14px;padding-left:18px;color:var(--mut)}.card li{margin:3px 0}.card li b{color:var(--tx);font-weight:500}
+.metrics{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.metrics span{font-family:"JetBrains Mono",monospace;font-size:12px;color:var(--ok);border:1px solid color-mix(in srgb,var(--ok) 40%,transparent);padding:3px 9px;border-radius:3px}
+.links{display:flex;gap:16px;flex-wrap:wrap;margin-top:14px;font-size:14px}
+details{margin-top:6px;border-top:1px dashed var(--line);padding-top:10px}
+summary{cursor:pointer;color:var(--cy);font-size:14px;list-style:none}summary::-webkit-details-marker{display:none}
+summary::before{content:"+ ";font-family:"JetBrains Mono",monospace}details[open] summary::before{content:"- "}
+details pre{margin:10px 0 0;padding:12px;background:var(--bg);border:1px solid var(--line);border-radius:4px;overflow-x:auto;font-size:12px;line-height:1.55;color:var(--mut);font-family:"JetBrains Mono",monospace}
+/* timeline */
+.tl{border-left:1px solid var(--line);margin-left:6px;padding-left:22px;display:grid;gap:20px}
+.tl>div{position:relative}.tl>div::before{content:"";position:absolute;left:-28px;top:7px;width:11px;height:11px;border-radius:50%;background:var(--bg);border:2px solid var(--cy)}
+.tl h3{margin:0;font-size:17px;font-weight:600}.tl .d{font-family:"JetBrains Mono",monospace;font-size:12px;color:var(--mg)}
+.tl p{margin:4px 0 0;color:var(--mut)}
+.cert{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}
+.cert .st{font-family:"JetBrains Mono",monospace;font-size:12px;color:var(--ok)}.cert .st.wip{color:var(--mg)}
+/* contact */
+.contact{text-align:left;margin-bottom:56px}
+.mail{font-family:"JetBrains Mono",monospace;font-size:clamp(16px,3.4vw,24px);color:var(--cy);word-break:break-all}
+footer{border-top:1px solid var(--line);padding:22px 0 30px;color:var(--mut);font-size:13px}
+#toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translate(-50%,20px);background:var(--cy);color:var(--bg);padding:8px 16px;border-radius:4px;opacity:0;transition:.2s;pointer-events:none;font-weight:600}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+@media (max-width:820px){.hero{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}.grid2{grid-template-columns:1fr}nav ul{gap:14px}}
+dialog{background:var(--panel);color:var(--tx);border:1px solid var(--cy);border-radius:10px;padding:0;width:min(760px,calc(100% - 24px));max-height:calc(100dvh - 32px);box-shadow:0 0 60px var(--glow)}
+dialog::backdrop{background:rgba(3,6,10,.8);backdrop-filter:blur(3px)}
+.dh{position:sticky;top:0;display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:16px 20px;background:var(--panel);border-bottom:1px solid var(--line);z-index:1}
+.dh h3{margin:0;font-size:22px}.dh .tag{margin:2px 0 0}
+.dh button{background:none;border:1px solid var(--line);color:var(--tx);border-radius:4px;padding:4px 10px;cursor:pointer;font:500 13px "JetBrains Mono",monospace}.dh button:hover{border-color:var(--mg);color:var(--mg)}
+.db{padding:2px 20px 24px}.db h4{color:var(--mg);font:500 14px "JetBrains Mono",monospace;margin:22px 0 6px}
+.db p,.db li{color:var(--mut);margin:0 0 6px}.db ul{padding-left:18px;margin:0}
+.db pre{margin:0;padding:12px;background:var(--bg);border:1px solid var(--line);border-radius:4px;overflow-x:auto;font:12px/1.55 "JetBrains Mono",monospace;color:var(--mut)}
+.db .links{margin-top:20px}
+.clk{cursor:pointer;transition:border-color .15s}.clk:hover{border-color:var(--cy)}
+.more{margin-top:14px;font-size:14px;padding:7px 14px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.cur{animation:none}#rain{display:none}}
+  </style>
+  <style id="s-shared">
+   html[data-skin="pop"] .only-cyber,html[data-skin="cyber"] .only-pop{display:none!important}
+html[data-skin="cyber"] .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+html[data-skin="cyber"] .wy{background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--mg);border-radius:8px;padding:18px}
+html[data-skin="cyber"] .wy b{display:block;color:var(--cy);margin-bottom:6px}
+html[data-skin="cyber"] .wy p{margin:0;color:var(--mut)}
+@media (max-width:820px){html[data-skin="cyber"] .grid3{grid-template-columns:1fr}}
+#skin{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:40;padding:10px 16px;border-radius:999px;font:700 14px system-ui,sans-serif;cursor:pointer;border:3px solid #16112e;background:#ffd23f;color:#16112e;box-shadow:3px 3px 0 #16112e}
+#skin:hover{filter:brightness(1.05)}
+  </style>
+  <script>
+   (function(){var k="pop";try{k=localStorage.getItem("skin")||"pop"}catch(e){}if(k!=="cyber")k="pop";document.documentElement.dataset.skin=k;document.getElementById("s-cyber").media=k==="cyber"?"all":"not all";document.getElementById("s-pop").media=k==="pop"?"all":"not all"})()
+  </script>
+ </head>
+ <body>
+  <canvas aria-hidden="true" class="only-cyber" id="rain">
+  </canvas>
+  <nav>
+   <div class="wrap">
+    <a class="logo mono" href="#top">
+     <span class="only-cyber">
+      siri
+      <b>
+       @
+      </b>
+      portfolio
+     </span>
+     <span class="only-pop">
+      Siri
+      <b>
+       .
+      </b>
+     </span>
+    </a>
+    <ul>
+     <li>
+      <a href="#about">
+       about
+      </a>
+     </li>
+     <li>
+      <a href="#skills">
+       skills
+      </a>
+     </li>
+     <li>
+      <a href="#projects">
+       projects
+      </a>
+     </li>
+     <li>
+      <a href="#mini">
+       mini
+      </a>
+     </li>
+     <li>
+      <a href="#experience">
+       experience
+      </a>
+     </li>
+     <li>
+      <a href="#certs">
+       certs
+      </a>
+     </li>
+     <li>
+      <a href="#contact">
+       contact
+      </a>
+     </li>
+    </ul>
+   </div>
+  </nav>
+  <main class="wrap" id="top">
+   <div class="hero only-cyber">
+    <div>
+     <h1>
+      K. Bhuvana Siri
+      <span>
+       builds things that run.
+      </span>
+     </h1>
+     <p class="lead">
+      AI &amp; Data Science student who likes taking an idea from a notebook to something deployed: data, model, API and front end. Most of what I know came from fixing things that broke.
+     </p>
+     <div class="btns">
+      <a class="btn fill" href="#projects">
+       View projects
+      </a>
+      <a class="btn" href="https://github.com/Siri-2030" rel="noopener" target="_blank">
+       GitHub
+      </a>
+      <button class="btn" id="copy2" type="button">
+       Copy email
+      </button>
+     </div>
+    </div>
+    <div aria-label="Terminal introducing Bhuvana Siri" class="term" role="img">
+     <header>
+      <i>
+      </i>
+      <i>
+      </i>
+      <i>
+      </i>
+      <span class="mono">
+       bash: ~/siri
+      </span>
+     </header>
+     <pre id="tty"></pre>
+    </div>
+   </div>
+   <div class="hero only-pop">
+    <div>
+     <span class="hi">
+      Aspiring AI Engineer
+     </span>
+     <h1>
+      I’m Siri. I build AI systems
+      <span>
+       that actually run.
+      </span>
+     </h1>
+     <p class="lead">
+      I’m a pre-final year AI &amp; Data Science student at KLEF in Vijayawada. I like taking an idea from a notebook to something deployed: the data, the model, the API and the front end. Most of what I know came from fixing things that broke, like a corrupted Git repo, a crashing container and a database that wouldn’t trust its own certificate.
+     </p>
+     <div class="btns">
+      <a class="btn fill" href="#projects">
+       See my work
+      </a>
+      <a class="btn" href="https://github.com/Siri-2030" rel="noopener" target="_blank">
+       GitHub
+      </a>
+      <button class="btn" id="copy" type="button">
+       Copy email
+      </button>
+     </div>
+    </div>
+    <div class="me">
+     <div aria-hidden="true" class="av">
+      KS
+     </div>
+     <b>
+      K. Bhuvana Siri
+     </b>
+     <span>
+      AI &amp; Data Science, KL University
+     </span>
+     <span>
+      Vijayawada, India
+     </span>
+     <span class="ok">
+      Open to AI engineer roles
+     </span>
+    </div>
+   </div>
+   <div class="stats">
+    <div class="stat">
+     <b>
+      9.4
+     </b>
+     <span>
+      CGPA at KLEF
+     </span>
+    </div>
+    <div class="stat">
+     <b>
+      4
+     </b>
+     <span>
+      deployed projects
+     </span>
+    </div>
+    <div class="stat">
+     <b>
+      44
+     </b>
+     <span>
+      automated tests, one pipeline
+     </span>
+    </div>
+    <div class="stat">
+     <b>
+      2
+     </b>
+     <span>
+      cloud certifications earned
+     </span>
+    </div>
+   </div>
+   <div aria-hidden="true" class="marq only-pop">
+    <div>
+     <span>
+      Python
+     </span>
+     <span>
+      Pandas
+     </span>
+     <span>
+      NumPy
+     </span>
+     <span>
+      Java
+     </span>
+     <span>
+      Spring Boot
+     </span>
+     <span>
+      React
+     </span>
+     <span>
+      FastAPI
+     </span>
+     <span>
+      LLM tool-calling
+     </span>
+     <span>
+      Docker
+     </span>
+     <span>
+      GitHub Actions
+     </span>
+     <span>
+      MLflow
+     </span>
+     <span>
+      TensorFlow
+     </span>
+     <span>
+      PostgreSQL
+     </span>
+     <span>
+      GCP
+     </span>
+     <span>
+      Python
+     </span>
+     <span>
+      Pandas
+     </span>
+     <span>
+      NumPy
+     </span>
+     <span>
+      Java
+     </span>
+     <span>
+      Spring Boot
+     </span>
+     <span>
+      React
+     </span>
+     <span>
+      FastAPI
+     </span>
+     <span>
+      LLM tool-calling
+     </span>
+     <span>
+      Docker
+     </span>
+     <span>
+      GitHub Actions
+     </span>
+     <span>
+      MLflow
+     </span>
+     <span>
+      TensorFlow
+     </span>
+     <span>
+      PostgreSQL
+     </span>
+     <span>
+      GCP
+     </span>
+    </div>
+   </div>
+   <section class="why">
+    <h2>
+     Why I build
+    </h2>
+    <p class="sub">
+     Three projects, three kinds of people I had in mind while building.
+    </p>
+    <div class="grid3">
+     <div class="wy y">
+      <b>
+       For farmers and fishermen
+      </b>
+      <p>
+       WeatherGPT turns forecasts into plain advice in their own language, like whether it is safe to take a boat out.
+      </p>
+     </div>
+     <div class="wy p">
+      <b>
+       For women who need help
+      </b>
+      <p>
+       FreeRein puts helplines, counselors and support resources in one place.
+      </p>
+     </div>
+     <div class="wy m">
+      <b>
+       For students
+      </b>
+      <p>
+       Force: A Push or Pull makes a Physics idea something you can see.
+      </p>
+     </div>
+    </div>
+   </section>
+   <section id="about">
+    <h2>
+     <span class="p only-cyber">
+      ~/
+     </span>
+     <span class="only-cyber">
+      about
+     </span>
+     <span class="only-pop">
+      About me
+     </span>
+    </h2>
+    <p class="sub">
+     What I work on and what I'm looking for.
+    </p>
+    <div class="grid2">
+     <div class="box">
+      <h3>
+       Focus areas
+      </h3>
+      <p>
+       I work across the whole path: exploring and cleaning data, training and checking models, wrapping them in APIs, building the front end and shipping it with Docker and CI. Most projects on this page are live or have an automated test suite behind them.
+      </p>
+      <div class="chips" style="margin-top:12px">
+       <span class="chip">
+        Full-stack development
+       </span>
+       <span class="chip">
+        Data science
+       </span>
+       <span class="chip">
+        Machine learning
+       </span>
+       <span class="chip">
+        Model orchestration
+       </span>
+       <span class="chip">
+        MLOps
+       </span>
+       <span class="chip">
+        AI engineering
+       </span>
+      </div>
+     </div>
+     <div class="box">
+      <h3>
+       Career goal
+      </h3>
+      <p>
+       I’m looking for an AI or ML engineer internship where I can work on real systems, learn from people who ship them, and grow into a full-time role.
+      </p>
+     </div>
+     <div class="box">
+      <h3>
+       Education
+      </h3>
+      <p>
+       <b>
+        B.Tech, AI &amp; Data Science
+       </b>
+       , KL University (KLEF), Vijayawada, 2024 to 2028, CGPA 9.4/10.
+       <br/>
+       BS in Data Science &amp; AI, IIT Guwahati (Online), 2024 to 2028.
+      </p>
+     </div>
+     <div class="box">
+      <h3>
+       Beyond code
+      </h3>
+      <p>
+       Technical contributor at the Intelligensia Club and core member of the National Service Scheme (NSS) at KLEF, since 2025. Right now I’m preparing for the AWS Solutions Architect Associate exam.
+      </p>
+     </div>
+    </div>
+   </section>
+   <section id="skills">
+    <h2>
+     <span class="p only-cyber">
+      ~/
+     </span>
+     <span class="only-cyber">
+      skills
+     </span>
+     <span class="only-pop">
+      My toolbox
+     </span>
+    </h2>
+    <p class="sub">
+     Grouped by what I use them for.
+    </p>
+    <div class="skills">
+     <div class="box">
+      <h3>
+       AI &amp; ML
+      </h3>
+      <div class="chips">
+       <span class="chip">
+        Model orchestration
+       </span>
+       <span class="chip">
+        Feature engineering
+       </span>
+       <span class="chip">
+        LLM tool-calling
+       </span>
+       <span class="chip">
+        Gemini
+       </span>
+       <span class="chip">
+        Groq
+       </span>
+       <span class="chip">
+        Ollama
+       </span>
+       <span class="chip">
+        LangChain
+       </span>
+       <span class="chip">
+        Whisper
+       </span>
+       <span class="chip">
+        TensorFlow
+       </span>
+       <span class="chip">
+        scikit-learn
+       </span>
+       <span class="chip">
+        Cloud ML APIs
+       </span>
+      </div>
+     </div>
+     <div class="box">
+      <h3>
+       Data science
+      </h3>
+      <div class="chips">
+       <span class="chip">
+        Pandas
+       </span>
+       <span class="chip">
+        NumPy
+       </span>
+       <span class="chip">
+        Matplotlib
+       </span>
+       <span class="chip">
+        Seaborn
+       </span>
+       <span class="chip">
+        SciPy
+       </span>
+       <span class="chip">
+        Jupyter
+       </span>
+       <span class="chip">
+        yfinance
+       </span>
+       <span class="chip">
+        Exploratory data analysis
+       </span>
+       <span class="chip">
+        Data cleaning
+       </span>
+       <span class="chip">
+        Feature engineering
+       </span>
+       <span class="chip">
+        Time-series analysis
+       </span>
+       <span class="chip">
+        Data validation
+       </span>
+       <span class="chip">
+        Model evaluation
+       </span>
+       <span class="chip">
+        Data visualization
+       </span>
+      </div>
+     </div>
+     <div class="box">
+      <h3>
+       Languages
+      </h3>
+      <div class="chips">
+       <span class="chip">
+        Python
+       </span>
+       <span class="chip">
+        Java
+       </span>
+       <span class="chip">
+        SQL
+       </span>
+       <span class="chip">
+        JavaScript ES6+
+       </span>
+       <span class="chip">
+        C
+       </span>
+      </div>
+     </div>
+     <div class="box">
+      <h3>
+       Web &amp; backend
+      </h3>
+      <div class="chips">
+       <span class="chip">
+        Spring Boot
+       </span>
+       <span class="chip">
+        Spring Security
+       </span>
+       <span class="chip">
+        FastAPI
+       </span>
+       <span class="chip">
+        Node.js
+       </span>
+       <span class="chip">
+        Express
+       </span>
+       <span class="chip">
+        React
+       </span>
+       <span class="chip">
+        Tailwind CSS
+       </span>
+       <span class="chip">
+        Streamlit
+       </span>
+       <span class="chip">
+        REST APIs
+       </span>
+      </div>
+     </div>
+     <div class="box">
+      <h3>
+       Databases
+      </h3>
+      <div class="chips">
+       <span class="chip">
+        MySQL
+       </span>
+       <span class="chip">
+        PostgreSQL
+       </span>
+       <span class="chip">
+        Schema design
+       </span>
+       <span class="chip">
+        B-Tree indexing
+       </span>
+      </div>
+     </div>
+     <div class="box">
+      <h3>
+       MLOps &amp; DevOps
+      </h3>
+      <div class="chips">
+       <span class="chip">
+        Docker
+       </span>
+       <span class="chip">
+        GitHub Actions
+       </span>
+       <span class="chip">
+        MLflow
+       </span>
+       <span class="chip">
+        DVC
+       </span>
+       <span class="chip">
+        Prometheus
+       </span>
+       <span class="chip">
+        Grafana
+       </span>
+       <span class="chip">
+        GCP
+       </span>
+       <span class="chip">
+        AWS
+       </span>
+       <span class="chip">
+        Vercel
+       </span>
+       <span class="chip">
+        Render
+       </span>
+      </div>
+     </div>
+     <div class="box">
+      <h3>
+       Testing &amp; process
+      </h3>
+      <div class="chips">
+       <span class="chip">
+        pytest
+       </span>
+       <span class="chip">
+        Postman
+       </span>
+       <span class="chip">
+        Swagger
+       </span>
+       <span class="chip">
+        Unit and regression tests
+       </span>
+       <span class="chip">
+        Agile/Scrum
+       </span>
+       <span class="chip">
+        Git
+       </span>
+       <span class="chip">
+        SDLC
+       </span>
+      </div>
+     </div>
+    </div>
+   </section>
+   <section id="projects">
+    <h2>
+     <span class="p only-cyber">
+      ~/
+     </span>
+     <span class="only-cyber">
+      projects
+     </span>
+     <span class="only-pop">
+      Things I’ve built
+     </span>
+    </h2>
+    <p class="sub">
+     Five projects across AI, MLOps, full stack and IoT. The first four are deployed or containerised and tested.
+    </p>
+    <div class="proj">
+     <article class="card">
+      <h3>
+       WeatherGPT
+      </h3>
+      <span class="tag">
+       Conversational AI weather assistant | 2026 | Selected in KLEF's internal round for Smart India Hackathon
+      </span>
+      <ul>
+       <li>
+        Answers weather questions in
+        <b>
+         English and 10 Indian languages
+        </b>
+        , by text or voice, grounded in NOAA GFS data via Open-Meteo so the model never invents numbers.
+       </li>
+       <li>
+        LLM extracts location and forecast horizon, then calls the data layer.
+        <b>
+         Groq with Gemini fallback
+        </b>
+        , Ollama for offline use.
+       </li>
+       <li>
+        Six advisory personas, rule-based severe-weather alerts, live map, charts, Whisper and gTTS voice with a text fallback.
+       </li>
+      </ul>
+      <div class="metrics">
+       <span>
+        22 offline tests
+       </span>
+       <span>
+        2 Render services
+       </span>
+       <span>
+        6 personas
+       </span>
+      </div>
+      <div class="chips">
+       <span class="chip">
+        Python
+       </span>
+       <span class="chip">
+        FastAPI
+       </span>
+       <span class="chip">
+        Streamlit
+       </span>
+       <span class="chip">
+        LangChain
+       </span>
+       <span class="chip">
+        Whisper
+       </span>
+       <span class="chip">
+        Docker
+       </span>
+      </div>
+      <details>
+       <summary>
+        Request flow
+       </summary>
+       <pre>user (text or voice)
+  -&gt; Streamlit UI
+  -&gt; POST /chat (message + history)
+  -&gt; FastAPI  -&gt; LLM router
+       1. extract location + horizon
+       2. geocode, fetch NWP + air quality, run alert rules
+       3. build prompt: persona + live JSON + history
+       4. answer in the user's language
+  -&gt; answer + map + alerts + charts + spoken reply</pre>
+      </details>
+      <div class="links">
+       <a href="https://weathergpt-frontend-48hk.onrender.com" rel="noopener" target="_blank">
+        Live demo
+       </a>
+      </div>
+     </article>
+     <article class="card m">
+      <h3>
+       MLOps: CI/CD pipeline for machine learning
+      </h3>
+      <span class="tag">
+       GitHub Actions | 2026 | Course project, MLOps (24SDAD03)
+      </span>
+      <ul>
+       <li>
+        Every push lints, validates data, trains, tests,
+        <b>
+         gates
+        </b>
+        , containerises, deploys and monitors a wine-quality Random Forest.
+       </li>
+       <li>
+        A model below
+        <b>
+         0.70 accuracy or 0.65 macro-F1
+        </b>
+        exits with code 1, so Docker build and deployment never run. I proved it by setting the threshold to 0.99.
+       </li>
+       <li>
+        Data versioned with DVC, runs tracked in MLflow, served by FastAPI in Docker, monitored with Prometheus and Grafana.
+       </li>
+      </ul>
+      <div class="metrics">
+       <span>
+        0.7469 accuracy
+       </span>
+       <span>
+        0.7096 macro-F1
+       </span>
+       <span>
+        44 of 44 tests pass
+       </span>
+       <span>
+        CI ~2 min
+       </span>
+      </div>
+      <div class="chips">
+       <span class="chip">
+        scikit-learn
+       </span>
+       <span class="chip">
+        DVC
+       </span>
+       <span class="chip">
+        MLflow
+       </span>
+       <span class="chip">
+        GitHub Actions
+       </span>
+       <span class="chip">
+        Docker
+       </span>
+       <span class="chip">
+        FastAPI
+       </span>
+       <span class="chip">
+        Prometheus
+       </span>
+       <span class="chip">
+        Grafana
+       </span>
+      </div>
+      <details>
+       <summary>
+        Pipeline
+       </summary>
+       <pre>push -&gt; CI: ruff lint -&gt; dvc pull -&gt; data checks
+            -&gt; train + log to MLflow -&gt; 44 pytest tests
+            -&gt; validation gate (acc &gt;= 0.70, F1 &gt;= 0.65)
+            -&gt; docker build
+CI success -&gt; CD (workflow_run): push to GHCR (latest + SHA)
+            -&gt; deploy -&gt; health check -&gt; /metrics -&gt; Grafana</pre>
+      </details>
+     </article>
+     <article class="card">
+      <h3>
+       FreeRein
+      </h3>
+      <span class="tag">
+       Women's safety and support platform | Full-stack | 2026
+      </span>
+      <ul>
+       <li>
+        Spring Boot REST APIs with
+        <b>
+         JWT and role-based access
+        </b>
+        for victims, counselors and administrators. Public sign-up cannot create admin accounts.
+       </li>
+       <li>
+        Resources page with helplines, a victim-counselor chat interface and an admin module. React and Tailwind front end on Vite.
+       </li>
+       <li>
+        Frontend on Vercel, backend on Render, PostgreSQL on Neon, deployed independently from two repositories.
+       </li>
+      </ul>
+      <div class="chips">
+       <span class="chip">
+        Java
+       </span>
+       <span class="chip">
+        Spring Boot
+       </span>
+       <span class="chip">
+        Spring Security
+       </span>
+       <span class="chip">
+        JWT
+       </span>
+       <span class="chip">
+        React
+       </span>
+       <span class="chip">
+        PostgreSQL
+       </span>
+       <span class="chip">
+        Postman
+       </span>
+      </div>
+      <div class="links">
+       <a href="https://free-rein.vercel.app/" rel="noopener" target="_blank">
+        Live demo
+       </a>
+       <a href="https://github.com/Siri-2030/FreeRein" rel="noopener" target="_blank">
+        Frontend repo
+       </a>
+       <a href="https://github.com/Siri-2030/FreeRein--BackendRepo" rel="noopener" target="_blank">
+        Backend repo
+       </a>
+      </div>
+     </article>
+     <article class="card m">
+      <h3>
+       Virtual Art Gallery
+      </h3>
+      <span class="tag">
+       Full-stack SPA | Nov 2025 | Team lead, Agile/Scrum
+      </span>
+      <ul>
+       <li>
+        Visitors browse artworks and read their history. Artists register, log in and upload work. Passwords hashed with bcrypt, sessions via JWT.
+       </li>
+       <li>
+        Three-tier deployment: React 19 on Netlify, Express 5 API on Render, MySQL-compatible TiDB Cloud over SSL.
+       </li>
+       <li>
+        Debugged a corrupted Git repository, SSL certificate handling and environment configuration across local and cloud.
+       </li>
+      </ul>
+      <div class="chips">
+       <span class="chip">
+        React 19
+       </span>
+       <span class="chip">
+        Vite
+       </span>
+       <span class="chip">
+        Express
+       </span>
+       <span class="chip">
+        MySQL
+       </span>
+       <span class="chip">
+        Axios
+       </span>
+       <span class="chip">
+        Tailwind CSS
+       </span>
+      </div>
+      <div class="links">
+       <a href="https://virtualartgallary.netlify.app/" rel="noopener" target="_blank">
+        Live demo
+       </a>
+      </div>
+     </article>
+     <article class="card">
+      <h3>
+       Smart Classroom
+      </h3>
+      <span class="tag">
+       Internet of Things | Arduino prototype
+      </span>
+      <ul>
+       <li>
+        An
+        <b>
+         Arduino-based prototype
+        </b>
+        that combines multiple sensors to automate selected classroom functions.
+       </li>
+       <li>
+        My part: hardware implementation, sensor integration and Arduino programming.
+       </li>
+       <li>
+        Covers embedded-systems basics and how hardware and software work together.
+       </li>
+      </ul>
+      <div class="chips">
+       <span class="chip">
+        Arduino
+       </span>
+       <span class="chip">
+        Sensors
+       </span>
+       <span class="chip">
+        IoT
+       </span>
+       <span class="chip">
+        Embedded systems
+       </span>
+      </div>
+     </article>
+    </div>
+   </section>
+   <section id="mini">
+    <h2>
+     <span class="p only-cyber">
+      ~/
+     </span>
+     <span class="only-cyber">
+      mini_projects
+     </span>
+     <span class="only-pop">
+      Smaller builds that taught me a lot
+     </span>
+    </h2>
+    <p class="sub">
+     Academic and practical work that built my foundations.
+    </p>
+    <div class="skills">
+     <div class="box">
+      <h3>
+       Force: A Push or Pull
+      </h3>
+      <span class="tag">
+       Web development | Individual project
+      </span>
+      <p>
+       An educational site that helps school students understand force in Physics, using real-life examples and visual illustrations to show how a push or pull starts, stops, speeds up, slows down or redirects an object. Responsive on desktop and mobile. I designed, built and deployed it on my own.
+      </p>
+      <div class="chips" style="margin-top:12px">
+       <span class="chip">
+        HTML5
+       </span>
+       <span class="chip">
+        CSS3
+       </span>
+       <span class="chip">
+        JavaScript
+       </span>
+       <span class="chip">
+        Vercel
+       </span>
+      </div>
+      <div class="links">
+       <a href="https://internship-project-force-push-pull-pearl.vercel.app/" rel="noopener" target="_blank">
+        Live demo
+       </a>
+      </div>
+     </div>
+     <div class="box">
+      <h3>
+       Python Electricity Bill Calculator
+      </h3>
+      <span class="tag">
+       Python programming | Console application
+      </span>
+      <p>
+       A console program that takes the units of electricity consumed and calculates the bill from predefined tariff rates using conditional logic, replacing slow and error-prone manual calculation. I wrote the billing logic and input handling on my own.
+      </p>
+      <div class="chips" style="margin-top:12px">
+       <span class="chip">
+        Python
+       </span>
+       <span class="chip">
+        Conditionals
+       </span>
+       <span class="chip">
+        Console I/O
+       </span>
+      </div>
+     </div>
+    </div>
+   </section>
+   <section id="experience">
+    <h2>
+     <span class="p only-cyber">
+      ~/
+     </span>
+     <span class="only-cyber">
+      experience
+     </span>
+     <span class="only-pop">
+      Internships
+     </span>
+    </h2>
+    <p class="sub">
+     Internships in 2026.
+    </p>
+    <div class="tl">
+     <div>
+      <span class="d">
+       Jun 2026 to Jul 2026
+      </span>
+      <h3>
+       Data Science Intern, Thiranex
+      </h3>
+      <p>
+       Built a Python ML pipeline on live AAPL data from yfinance: moving average, return and volatility features, and a Random Forest predicting next-day direction. Evaluated with a leakage-safe time-series split using accuracy, classification report and confusion matrix.
+      </p>
+     </div>
+     <div>
+      <span class="d">
+       Jun 2026 to Aug 2026
+      </span>
+      <h3>
+       Google AI-ML Virtual Intern, EduSkills with AICTE
+      </h3>
+      <p>
+       Completed the Google Cloud Skills Boost track: TensorFlow neural networks, object detection, image classification and Cloud ML APIs.
+      </p>
+     </div>
+    </div>
+   </section>
+   <section id="certs">
+    <h2>
+     <span class="p only-cyber">
+      ~/
+     </span>
+     <span class="only-cyber">
+      certifications
+     </span>
+     <span class="only-pop">
+      Certifications
+     </span>
+    </h2>
+    <p class="sub">
+     Cloud and platform credentials.
+    </p>
+    <div class="proj">
+     <div class="box cert">
+      <div>
+       <h3>
+        Google Cloud Certified, Associate Cloud Engineer
+       </h3>
+       <p>
+        Jul 2026
+       </p>
+      </div>
+      <span class="st">
+       earned
+      </span>
+     </div>
+     <div class="box cert">
+      <div>
+       <h3>
+        ServiceNow Certified Implementation Specialist, Data Foundations (CMDB and CSDM)
+       </h3>
+       <p>
+        Sep 2026
+       </p>
+      </div>
+      <span class="st">
+       earned
+      </span>
+     </div>
+     <div class="box cert">
+      <div>
+       <h3>
+        AWS Certified Solutions Architect, Associate (SAA-C03)
+       </h3>
+       <p>
+        Preparing for the exam
+       </p>
+      </div>
+      <span class="st wip">
+       in progress
+      </span>
+     </div>
+    </div>
+   </section>
+   <section class="contact" id="contact">
+    <h2>
+     <span class="p only-cyber">
+      ~/
+     </span>
+     <span class="only-cyber">
+      contact
+     </span>
+     <span class="only-pop">
+      Let’s talk
+     </span>
+    </h2>
+    <p class="sub">
+     Open to AI Engineer, ML Engineer and Data Science internship roles. Based in Vijayawada, Andhra Pradesh, India.
+    </p>
+    <p>
+     <a class="mail" href="mailto:bsiri2030@outlook.com">
+      bsiri2030@outlook.com
+     </a>
+    </p>
+    <div class="btns">
+     <a class="btn fill" href="mailto:bsiri2030@outlook.com">
+      Send an email
+     </a>
+     <a class="btn" href="https://github.com/Siri-2030" rel="noopener" target="_blank">
+      github.com/Siri-2030
+     </a>
+    </div>
+   </section>
+  </main>
+  <footer>
+   <div class="wrap">
+    © 2026 K. Bhuvana Siri
+   </div>
+  </footer>
+  <dialog aria-labelledby="dt" id="dlg">
+   <div class="dh">
+    <div>
+     <h3 id="dt">
+     </h3>
+     <span class="tag" id="ds">
+     </span>
+    </div>
+    <button aria-label="Close details" id="dx" type="button">
+     Close
+    </button>
+   </div>
+   <div class="db" id="dbody">
+   </div>
+  </dialog>
+  <button aria-label="Switch portfolio theme" id="skin" type="button">
+  </button>
+  <div id="toast" role="status">
+   Email copied
+  </div>
+  <script>
+   (function(){
+var L=[["$ ","whoami"],["","K. Bhuvana Siri"],["$ ","cat role.txt"],["","Aspiring AI Engineer | Data Science | Full Stack"],["$ ","cat focus.txt"],["","data_science | ml_pipelines | model_orchestration | full_stack"],["$ ","ls certs/"],["","gcp-ace  servicenow-cis  aws-saa(in progress)"],["$ ","status"],["","open to AI engineer roles"]];
+var el=document.getElementById("tty"),rm=matchMedia("(prefers-reduced-motion:reduce)").matches;
+function row(p,t){return (p?'<span class="pr">'+p+'</span>':'')+'<span class="'+(p?'k':'v')+'">'+t.replace(/&/g,"&amp;")+'</span>\n'}
+if(rm){el.innerHTML=L.map(function(l){return row(l[0],l[1])}).join("")+'<span class="pr">$ </span><span class="cur"></span>'}
+else{var out="",i=0,j=0;(function step(){if(i>=L.length){el.innerHTML=out+'<span class="pr">$ </span><span class="cur"></span>';return}
+var l=L[i];if(l[0]){j++;el.innerHTML=out+'<span class="pr">'+l[0]+'</span><span class="k">'+l[1].slice(0,j)+'</span><span class="cur"></span>';if(j>=l[1].length){out+=row(l[0],l[1]);i++;j=0;setTimeout(step,260)}else setTimeout(step,45)}
+else{out+=row("",l[1]);i++;el.innerHTML=out;setTimeout(step,200)}})()}
+var c=document.getElementById("rain");
+if(!rm&&c){var x=c.getContext("2d"),w,h,cols,d,ch="01<>{}/;$#".split("");
+function rs(){w=c.width=innerWidth;h=c.height=innerHeight;cols=Math.floor(w/18);d=Array.from({length:cols},function(){return Math.random()*h/18})}
+rs();addEventListener("resize",rs);
+setInterval(function(){if(document.documentElement.dataset.skin!=="cyber")return;x.fillStyle="rgba(7,11,18,.12)";x.fillRect(0,0,w,h);x.fillStyle="#19e3ff";x.font="14px JetBrains Mono,monospace";
+for(var n=0;n<cols;n++){x.fillText(ch[Math.floor(Math.random()*ch.length)],n*18,d[n]*18);if(d[n]*18>h&&Math.random()>.975)d[n]=0;d[n]++}},70)}
+var D={
+"WeatherGPT":{s:"Conversational AI weather assistant | 2026",l:[["Live demo","https://weathergpt-frontend-48hk.onrender.com"]],x:[
+["Problem","Weather data is usually raw numbers and charts in English. Farmers, fishermen and citizens need short, actionable advice in their own language, such as whether to irrigate this week or whether it is safe to take a boat out."],
+["What it does",["Replies in the user’s language and remembers earlier turns, so “and tomorrow?” keeps the location","Grounds every statement in live model data; the prompt forbids numbers that are not in it","Six advisory personas: general public, agriculture, disaster management, aviation, marine, researcher","Rule-based alerts for wind, thunderstorm risk, heavy rain, heat and air quality","Live map, 24-hour charts, 7-day outlook, voice input and spoken replies"]],
+["Request flow","<pre>user (text or voice) -> Streamlit UI\n -> POST /chat (message + history) -> FastAPI\n -> LLM router\n    1. extract location + forecast horizon\n    2. geocode, fetch NWP + air quality, run alert rules\n    3. build prompt: persona + live JSON + history\n    4. write the answer in the user’s language\n -> answer + map + alerts + charts + voice</pre>"],
+["Problems I solved",["NaN values broke JSON serialisation (HTTP 500): converted to null in the data layer","Hourly data was in UTC: converted to local time, starting from the current hour","“City, State” searches failed in the geocoder: search the name first, then pick the best match","A PyArrow import failure crashed the page: pinned it, added a build-time check, and made voice errors fall back to text chat","Blocking LLM calls froze the health check: endpoints now run in a thread pool"]],
+["Testing","22 offline test cases (21 run without the web framework) cover NaN handling, geocoding, alert rules, prompt assembly and voice text cleaning. A smoke test checks the live backend, including a follow-up question that must keep its location."],
+["Honest limits","wrf_simulator.py does not run the WRF model. It reads NOAA GFS output through Open-Meteo, and fetch_nwp_data() is the one place to swap in real WRF output. Data is coarse, alerts are not official warnings, and non-English answers have not been formally evaluated."],
+["Next",["Official IMD data and warnings","SMS or WhatsApp alerts for low-connectivity users","An evaluation set for factual accuracy and language quality"]]]},
+"MLOps: CI/CD pipeline for machine learning":{s:"GitHub Actions | 2026 | Team project, MLOps course at KLEF",l:[],x:[
+["Problem","ML systems change in three ways: code, data and model. Retraining, checking and redeploying by hand is slow, and a worse model can reach production unnoticed. This pipeline automates the cycle and puts a safety gate in front of deployment."],
+["Pipeline","<pre>push -> CI: ruff lint -> dvc pull -> data validation\n          -> train + log to MLflow -> 44 pytest tests\n          -> validation gate -> docker build\nCI ok -> CD (workflow_run): push image to GHCR\n          -> deploy -> health check\n          -> /metrics -> Prometheus -> Grafana</pre>"],
+["The gate","Accuracy must be at least 0.70 and macro-F1 at least 0.65, otherwise the job exits with code 1, the Docker build is skipped and CD never starts. The thresholds sit a realistic margin below the measured scores so normal run-to-run variation does not cause false failures."],
+["Results",["0.7469 accuracy and 0.7096 macro-F1 on 320 test rows (3-class UCI red wine quality, 1,599 rows)","After adding 20 rows via DVC: 0.7315 and 0.7093, gate still passed","44 of 44 tests passing: 15 data, 9 model, 6 gate, 14 API","CI about 2 minutes, CD about 3 minutes; no secrets in Git history"]],
+["Five scenarios I ran for real",["Initial full run, then automatic CD and a published image","An ordinary code edit that triggered the whole pipeline","A dataset change: DVC pointer updated, model retrained on 1,619 rows","Gate failure: threshold set to 0.99 and deployment blocked","Live monitoring: request counts and status codes in Grafana matched my traffic"]],
+["Limits and next steps","The gate only uses fixed thresholds and does not compare against the model in production, and the small dataset makes metrics vary between runs. Next: a champion-versus-challenger check, an MLflow model registry with rollback, drift alerts in Grafana and deployment with canary releases."]]},
+"FreeRein":{s:"Women’s safety and support platform | Full-stack | 2026",l:[["Live demo","https://free-rein.vercel.app/"],["Frontend repo","https://github.com/Siri-2030/FreeRein"],["Backend repo","https://github.com/Siri-2030/FreeRein--BackendRepo"]],x:[
+["Problem","People facing domestic violence or harassment often struggle to find reliable helplines, organised support and a way to reach counselors. FreeRein centralises these in one platform."],
+["Roles and modules",["Victim: support resources, helpline details and a chat with counselors","Counselor: a dedicated interface for victim-counselor conversations","Administrator: manages platform information and resources; public sign-up can never create an admin","Resources: helplines such as Women Helpline (India) 181 and a US hotline, served through REST APIs"]],
+["Architecture","<pre>React (Vercel) -- REST --> Spring Boot (Render)\n   -> Spring Security + JWT -> Service layer\n   -> Repository layer (Spring Data JPA)\n   -> Neon PostgreSQL</pre>"],
+["Security","Spring Security with JWT, role-based access control, protected REST endpoints, restricted administrator registration and database-backed authentication."],
+["Challenges",["Connecting two independently built apps over REST","JWT authentication with role restrictions","Moving from a local database to Neon PostgreSQL","Deploying frontend and backend separately and wiring their production URLs","Managing two Git repositories"]],
+["Next","Emergency SOS, GPS-based nearby support centres, anonymous requests, real-time messaging, counselor appointments, multilingual support and an admin analytics dashboard."]]},
+"Virtual Art Gallery":{s:"Full-stack SPA | Nov 2025 | Team lead, Agile/Scrum",l:[["Live demo","https://virtualartgallary.netlify.app/"]],x:[
+["Problem","Physical galleries limit access by place and opening hours, and emerging artists struggle for visibility. A digital gallery lets anyone explore art from a browser and lets artists reach an audience directly."],
+["Features",["Gallery with images, titles and artwork details: description, artist credit, cultural history and price","Registration and login with bcrypt-hashed passwords and JWT sessions","Artwork upload for artists","Single-page routing that survives refresh, and sample artworks shown if the server cannot be reached"]],
+["Architecture","<pre>React 19 + Vite (Netlify)\n  -> Axios / REST -> Express 5 API (Render)\n  -> MySQL protocol + SSL (CA certificate)\n  -> TiDB Cloud: users, artworks</pre>"],
+["Database","Two tables. users holds id, username, password hash, role (visitor, artist, curator, admin) and created time. artworks holds title, description, image URL, cultural history, artist credit, price and artist_id, which references users.id."],
+["Problems I solved",["A corrupted Git repository: made a fresh recovery clone and applied my changes as a patch","A blank React page: fixed a useEffect in the ScrollToTop component","Cloud database SSL: loaded the CA certificate in the connection code","Broken image URLs (HTTP 400): replaced them with verified Wikimedia thumbnails","Netlify build path and refresh errors: corrected netlify.toml and added an index.html redirect"]],
+["Honest limits","The gallery page and backend connection are verified in production. Registration, login and upload still need a fresh-account test on the live site. The free Render tier sleeps after inactivity, and the app has not been load-tested."]]},
+"Force: A Push or Pull":{s:"Web development | Individual project",l:[["Live demo","https://internship-project-force-push-pull-pearl.vercel.app/"]],x:[
+["Problem","Traditional teaching can make force hard to picture. Students benefit from visual, interactive explanations."],
+["Solution","A responsive educational site that explains force as a push or pull and shows how it can start motion, stop it, change speed or change direction."],
+["Features",["Simple, attractive interface and easy navigation","Real-life examples of pushing and pulling","Visual illustrations","Responsive on desktop and mobile"]],
+["My role","I designed and built the whole site, implemented the frontend functionality, laid out the educational content and deployed it on Vercel."]]},
+"Python Electricity Bill Calculator":{s:"Python programming | Console application",l:[],x:[
+["Problem","Calculating electricity bills by hand is slow and error-prone."],
+["Solution","A program that reads units consumed and calculates the bill from predefined tariff rates using conditional logic."],
+["Concepts shown",["Variables and data types","User input and output","Conditional statements and arithmetic","Basic problem-solving"]],
+["My role","I wrote the billing logic, handled user input and produced the final bill on my own."]]},
+"Smart Classroom":{s:"Internet of Things | Arduino prototype",l:[],x:[
+["Problem","Classroom facilities are usually operated and monitored by hand. Automating selected functions with IoT shows how a smarter classroom could work."],
+["Solution","An Arduino-based prototype that integrates multiple sensors and uses their readings to trigger automated classroom functions."],
+["Concepts shown",["Internet of Things and embedded systems basics","Arduino programming and sensor integration","Hardware-software interaction and automation"]],
+["My role","I took part in the hardware build, sensor integration, Arduino programming and prototype development."]]}};
+var dlg=document.getElementById("dlg"),dbody=document.getElementById("dbody");
+function esc(s){return s.replace(/&/g,"&amp;").replace(/</g,"&lt;")}
+function openP(k){var p=D[k];document.getElementById("dt").textContent=k;document.getElementById("ds").textContent=p.s;
+var h=p.x.map(function(s){var b=s[1];var body=Array.isArray(b)?"<ul>"+b.map(function(i){return "<li>"+esc(i)+"</li>"}).join("")+"</ul>":(b.indexOf("<pre>")===0?b:"<p>"+esc(b)+"</p>");return "<h4>"+s[0]+"</h4>"+body}).join("");
+if(p.l.length)h+='<div class="links">'+p.l.map(function(l){return '<a href="'+l[1]+'" target="_blank" rel="noopener">'+l[0]+'</a>'}).join("")+"</div>";
+dbody.innerHTML=h;dlg.scrollTop=0;document.documentElement.style.overflow="hidden";dlg.showModal()}
+document.querySelectorAll("#projects .card,#mini .box").forEach(function(el){var k=el.querySelector("h3").textContent.trim();if(!D[k])return;
+el.classList.add("clk");var b=document.createElement("button");b.type="button";b.className="btn more";b.textContent="View full details";b.setAttribute("aria-label","View full details of "+k);el.appendChild(b);
+el.addEventListener("click",function(e){if(e.target.closest("a,summary"))return;openP(k)})});
+dlg.addEventListener("close",function(){document.documentElement.style.overflow=""});
+dlg.addEventListener("click",function(e){if(e.target===dlg)dlg.close()});
+document.getElementById("dx").onclick=function(){dlg.close()};
+function copyMail(){var t=document.getElementById("toast");
+function ok(){t.classList.add("on");setTimeout(function(){t.classList.remove("on")},1600)}
+try{navigator.clipboard.writeText("bsiri2030@outlook.com").then(ok,function(){location.href="mailto:bsiri2030@outlook.com"})}catch(e){location.href="mailto:bsiri2030@outlook.com"}}
+document.getElementById("copy").onclick=copyMail;document.getElementById("copy2").onclick=copyMail;
+var sk=document.getElementById("skin");
+function lab(){sk.textContent=document.documentElement.dataset.skin==="pop"?"Switch to cyber theme":"Switch to pop theme"}
+lab();
+sk.onclick=function(){var k=document.documentElement.dataset.skin==="pop"?"cyber":"pop";document.documentElement.dataset.skin=k;document.getElementById("s-cyber").media=k==="cyber"?"all":"not all";document.getElementById("s-pop").media=k==="pop"?"all":"not all";try{localStorage.setItem("skin",k)}catch(e){}lab()};
+})();
+  </script>
+ </body>
+</html>
+
